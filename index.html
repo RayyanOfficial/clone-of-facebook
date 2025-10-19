@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- LOGIN PAGE -->
+  <section id="auth-page" class="page-section" style="display:flex;">
+    <div class="auth-content">
+      <div class="auth-text">
+        <h1>facebook</h1>
+        <p>Connect with friends and the world around you on Facebook.</p>
+      </div>
+
+      <div class="auth-container" id="login-box">
+        <input type="text" placeholder="Email or phone number" />
+        <input type="password" placeholder="Password" />
+        <button class="login-btn" onclick="showDashboard()">Log In</button>
+        <a href="#" class="toggle-link" onclick="toggleSignup()">Create new account</a>
+      </div>
+
+      <div class="auth-container form-hidden" id="signup-box">
+        <div class="signup-header">
+          <h2>Create a new account</h2>
+          <p>It’s quick and easy.</p>
+        </div>
+        <div class="signup-name-fields">
+          <input type="text" placeholder="First name" />
+          <input type="text" placeholder="Surname" />
+        </div>
+        <input type="text" placeholder="Mobile number or email address" />
+        <input type="password" placeholder="New password" />
+        <button class="create-account-btn" onclick="showDashboard()">Sign Up</button>
+        <a href="#" class="toggle-link" onclick="toggleSignup()">Already have an account?</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section id="dashboard-page" class="page-section">
+    <nav id="navbar">
+      <div id="navbar-logo">facebook</div>
+      <button id="logout-btn" onclick="logout()">Logout</button>
+    </nav>
+
+    <div id="main-content">
+      <div id="sidebar-left">
+        <div class="sidebar-card">
+          <h3>Navigation</h3>
+          <a href="#" class="nav-link active">Home</a>
+          <a href="#" class="nav-link">Friends</a>
+          <a href="#" class="nav-link">Groups</a>
+          <a href="#" class="nav-link">Marketplace</a>
+        </div>
+      </div>
+
+      <div id="main-feed">
+        <div class="create-post-card">
+          <textarea rows="3" placeholder="What's on your mind?"></textarea>
+          <button class="post-btn">Post</button>
+        </div>
+
+        <div class="post-card">
+          <h4>John Doe</h4>
+          <p>Just started working on a new project! 🚀</p>
+        </div>
+        <div class="post-card">
+          <h4>Jane Smith</h4>
+          <p>Had a great weekend at the beach 🌊</p>
+        </div>
+      </div>
+
+      <div id="sidebar-right">
+        <div class="sidebar-card">
+          <h3>Friends</h3>
+          <div class="friend-card"><h4>Mike</h4><button class="add-btn">Add</button></div>
+          <div class="friend-card"><h4>Lisa</h4><button class="add-btn">Add</button></div>
+          <div class="friend-card"><h4>Tom</h4><button class="add-btn">Add</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+<script  src="script.js"></script>
+</body>
+</html>
